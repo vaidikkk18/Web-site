@@ -1,0 +1,313 @@
+<!doctype html>
+<html>
+<head>
+    <title>Sign in Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        .form-control::placeholder {
+            color: black;
+            font-size: 15px;
+        }
+        label {
+            color: white;
+            font-family: 'Times New Roman';
+        }
+        .form-container {
+            background: transparent; 
+            padding: 20px;
+            border-radius: 8px;
+            border:2px solid;
+			border-color:rgba(255, 255, 255, .2);
+			backdrop-filter:blur(20px);
+			color : white;
+        }
+        .form-control, .btn {
+            background: #f8f9fa;
+        }
+        .btn-custom {
+            background: url('./image/download.jpeg') no-repeat;
+            background-size: cover;
+            color: white;
+        }
+        #country{
+            background-color: lavenderblush;
+        }
+    </style>
+</head>
+
+<body style="background: url('./image/baground.jpeg') no-repeat; background-size: cover;">
+    <div class="container d-flex justify-content-center align-items-center min-vh-100">
+        <div class="form-container">
+            <form id="registrationForm" action="index.html" method="POST" autocomplete="off" onsubmit="return validateForm()">
+                <div class="text-center mb-4">
+                    <h1 style="font-family: 'Times New Roman'; color: white;">Registration</h1>
+                </div>
+                <div class="row">
+                    <div class="col-12 col-md-6 mb-3">
+                        <label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="Enter your Full Name" class="form-control" required>
+                    </div>
+                    <div class="col-12 col-md-6 mb-3">
+                        <label for="fathername">Father Name</label>
+                        <input type="text" id="fathername" name="fathername" placeholder="Enter your Father Name" class="form-control" required>
+                    </div>
+                    <div class="col-12 mb-3">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" class="form-control" required>
+                    </div>
+                    <div class="col-12 col-md-6 mb-3">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Enter your Password" class="form-control" required>
+                    </div>
+                    <div class="col-12 col-md-6 mb-3">
+                        <label for="confirmPassword">Confirm Password</label>
+                        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your Password" class="form-control" required>
+                    </div>
+                    <div class="col-12 col-md-6 mb-3">
+                        <label for="date">Birth of Date</label>
+                        <input type="date" id="date" name="date" class="form-control" required>
+                    </div>
+                    <div class="col-12 mb-3">
+                        <label for="country">Country</label>
+                        <select id="country" class="form-control" required>
+                            <option selected disabled>Select your country</option>
+                            <option>Afghanistan</option>
+                            <option>Albania</option>
+                            <option>Algeria </option>
+                            <option>Andorra</option>
+                            <option>Antgua and Barbuda</option>
+                            <option>Argentina</option>
+                            <option>Armenia</option>
+                            <option>Australia </option>
+                            <option>Austria </option>
+                            <option>Azerbijan</option>
+                            <option>Bahamas</option>
+                            <option>Bahrain </option>
+                            <option>Bangladesh </option>
+                            <option>Barbados </option>
+                            <option>Belarus </option>
+                            <option>Belgium</option>
+                            <option>Belize</option>
+                            <option>Benin</option>
+                            <option>Bhutan </option>
+                            <option>Bolivia</option>
+                            <option>Bosnia and Herzegovina </option>
+                            <option>Botswana </option>
+                            <option>Brazil </option>
+                            <option>Brunei</option>
+                            <option>Bulgaria</option>
+                            <option>Burkina Faso</option>
+                            <option>Burma </option>
+                            <option>Burundi </option>
+                            <option>Cambolia </option>
+                            <option>Cameroon </option>
+                            <option>Canada </option>
+                            <option>Cape Verde </option>
+                            <option> Central African Republic</option>
+                            <option>Chad </option>
+                            <option>Chile</option>
+                            <option>China</option>
+                            <option>Cambodia</option>
+                            <option>Comoros </option>
+                            <option>Congo Republic </option>
+                            <option>Costa Rica </option>
+                            <option>Cote d'lvoire</option>
+                            <option>Croatia</option>
+                            <option>Cuba </option>
+                            <option>Cyprus </option>
+                            <option>Czech Republic</option>
+                            <option>Denmark</option>
+                            <option>Djibouti</option>
+                            <option>Dominica </option>
+                            <option>Dominican Republic </option>
+                            <option>East Timor </option>
+                            <option>Ecuador </option>
+                            <option>Egypt </option>
+                            <option>El Salvador </option>
+                            <option>Equartial Guinea </option>
+                            <option>Eritrea </option>
+                            <option>Estonia </option>
+                            <option>Ethiopia </option>
+                            <option>Fiji </option>
+                            <option>Finland </option>
+                            <option>France </option>
+                            <option>Gabon The Gambia </option>
+                            <option>Georgia </option>
+                            <option>Germany </option>
+                            <option>Ghana </option>
+                            <option>Greece </option>
+                            <option>Grenada </option>
+                            <option>Guatemala </option>
+                            <option>Guinea </option>
+                            <option>Guinea-Bissau </option>
+                            <option>Guyana </option>
+                            <option>Haiti </option>
+                            <option>Honduras </option>
+                            <option>Hungary </option>
+                            <option>Iceland </option>
+                            <option>India </option>
+                            <option>Indonesia</option>
+                            <option>Iran</option>
+                            <option>Iraq </option>
+                            <option>Ireland </option>
+                            <option>Israel </option>
+                            <option>Italy </option>
+                            <option>Jamaica </option>
+                            <option>Japan </option>
+                            <option>Jordan </option>
+                            <option>Kazakhstan </option>
+                            <option>Kenya </option>
+                            <option>Kiribati </option>
+                            <option>Korea,North </option>
+                            <option>Korea,south </option>
+                            <option>Kuwait </option>
+                            <option>Kyrgyzstan</option>
+                            <option>Laos</option>
+                            <option>Latvia</option>
+                            <option>Lebanon </option>
+                            <option>Lesotho </option>
+                            <option>Liberia </option>
+                            <option>Libya </option>
+                            <option>Liechtenstein </option>
+                            <option>Lithuania </option>
+                            <option>Luxembourg </option>
+                            <option>Macedonia </option>
+                            <option>Madagascar </option>
+                            <option>Malawi </option>
+                            <option>Maldives </option>
+                            <option>Malaysia </option>
+                            <option>Mali </option>
+                            <option>Malta </option>
+                            <option>Marshall Islands </option>
+                            <option>Mauritania </option>
+                            <option>Mauritius </option>
+                            <option>Mexico </option>
+                            <option>Micronesia </option>
+                            <option>Moldova</option>
+                            <option>Monaco</option>
+                            <option>Mongolia</option>
+                            <option>Mobtenegro</option>
+                            <option>Morocco</option>
+                            <option>Mozambique</option>
+                            <option>Namibia</option>
+                            <option>Nauru</option>
+                            <option>Nepal</option>
+                            <option>Netherlands</option>
+                            <option>New Zealand</option>
+                            <option>Nicaragua</option>
+                            <option>Niger</option>
+                            <option>Nigeria</option>
+                            <option>Norway</option>
+                            <option>Oman</option>
+                            <option>Pakistan</option>
+                            <option>Palau</option>
+                            <option>Panama</option>
+                            <option>Papua New Guinea</option>
+                            <option>Paraguay</option>
+                            <option>Peru</option>
+                            <option>Philippines</option>
+                            <option>Poland</option>
+                            <option>Portugal</option>
+                            <option>Qatar</option>
+                            <option>Romania</option>
+                            <option>Russia</option>
+                            <option>Rwanda</option>
+                            <option>Saint Kitts and Nevis</option>
+                            <option>Saint Lucia</option>
+                            <option>Saint Vincent and the Grenadines</option>
+                            <option>Samoa</option>
+                            <option>San Marino</option>
+                            <option>Sao Tome and Principe</option>
+                            <option>Saudi Arabia</option>
+                            <option>Senegal</option>
+                            <option>Serbia</option>
+                            <option>Seychelles</option>
+                            <option>Sierra Leone</option>
+                            <option>Singapore</option>
+                            <option>Slovenia</option>
+                            <option>Slovakia</option>
+                            <option>Solomon Islands</option>
+                            <option>Somalia</option>
+                            <option>South Africa</option>
+                            <option>Spain</option>
+                            <option>Sri Lanka</option>
+                            <option>Sudan</option>
+                            <option>Suriname</option>
+                            <option>Swaziland</option>
+                            <option>Sweden</option>
+                            <option>Switzerland</option>
+                            <option>Syria</option>
+                            <option>Tajikistan</option>
+                            <option>Tanzania</option>
+                            <option>Thailand</option>
+                            <option>Togo</option>
+                            <option>Tonga</option>
+                            <option>Trinida and Tobago</option>
+                            <option>Tunisia</option>
+                            <option>Turkey</option>
+                            <option>Turkmenistan</option>
+                            <option>Tuvalu</option>
+                            <option>Uganda</option>
+                            <option>Ukraine</option>
+                            <option>United Arab Emirates</option>
+                            <option>United Kingdom</option>
+                            <option>United States of America</option>
+                            <option>Uruguay</option>
+                            <option>Uzbekistan</option>
+                            <option>Vanuatu</option>
+                            <option>Vatican City</option>
+                            <option>Venezuela</option>
+                            <option>Vietnam</option>
+                            <option>Yemen</option>
+                            <option>Zambia</option>
+                            <option>Zimbabwe</option>
+                        </select>
+                    </div>
+                    <div class="col-12 mb-3">
+                        <label>Gender</label><br>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="male" value="male" required>
+                            <label class="form-check-label" for="male">Male</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="female" value="female" required>
+                            <label class="form-check-label" for="female">Female</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="gender" id="other" value="other" required>
+                            <label class="form-check-label" for="other">Other</label>
+                        </div>
+                    </div>
+                    <div class="col-12 mb-3 text-center">
+                        <button type="submit" class="btn btn-custom w-100">Submit</button>
+                    </div>
+                    <div class="col-12 text-center">
+                        <button type="reset" class="btn btn-custom w-100">Reset Form</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function validateForm() {
+            const password = document.getElementById('password').value;
+            const confirmPassword = document.getElementById('confirmPassword').value;
+            
+			if(password.length<5 || password.length >20)
+			{
+				alert('please enter your password more than 5 and less than 20 charcter');
+                return false; 
+			}
+
+            if (password !== confirmPassword) {
+                alert('Passwords do not match!');
+                return false; 
+            }
+
+            return true; 
+        }
+    </script>
+    
+</body>
+</html>

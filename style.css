@@ -1,0 +1,34 @@
+.hero
+{
+
+   background : url("./image/th.jpeg") no-repeat;
+   background-size:cover;
+   padding: 100px 0
+}
+.img 
+{
+    width: 100%; 
+    height: 200px; 
+    object-fit: cover; 
+}
+.card 
+{
+    border: 0; 
+}
+.button-container 
+{
+    padding: 0; 
+}
+h3{
+		font-family: time new roman;
+      background-color: lightgray;
+}
+#services{
+
+   background-color:lavenderblush; 
+}
+h2{
+
+   font-family: time new roman;
+
+}
